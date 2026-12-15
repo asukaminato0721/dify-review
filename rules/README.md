@@ -20,3 +20,4 @@ Seen in review, but a linter rule in the api/ ruff config would catch them:
 - **ruff SIM117** (4 threads): Merge nested `with` statements: `with a as b, c as d:`. e.g. https://github.com/langgenius/dify/pull/37621#discussion_r3434289234
 - **ruff UP037 / prefer Self** (2 threads): No quoted annotations; use `Self` / a lambda for SQLAlchemy relationships. e.g. https://github.com/langgenius/dify/pull/45168#discussion_r4476556666
 - **ruff PLC2701 (import-private-name)** (1 threads): No imports from private modules such as `httpx._models`. e.g. https://github.com/langgenius/dify/pull/45726#discussion_r4500483284
+- **ruff UP046/UP047 (PEP 695 generic / ParamSpec syntax)** (1 threads): Use inline `[**P]` / `[T]` type parameter lists instead of module-level `_P = ParamSpec("_P")`. e.g. https://github.com/langgenius/dify/pull/46365#discussion_r4853803743

@@ -1,0 +1,18 @@
+# Distilled from 4 review threads in datasets 2026-12-07 and 2026-12-15.
+severity = 'nit'
+threshold = 0.50
+paths = ['api/tests/**/*.py', 'api/providers/**/tests/**/*.py']
+gate = true
+hint = '\bclass\s+\w+\([^)]*\bTypedDict\b'
+examples = [
+  'https://github.com/langgenius/dify/pull/46366#discussion_r4578017870',
+  'https://github.com/langgenius/dify/pull/46451#discussion_r4578736836',
+  'https://github.com/langgenius/dify/pull/46458#discussion_r4579403350',
+  'https://github.com/langgenius/dify/pull/46459#discussion_r4579404545',
+]
+
+[noul]
+question = '''
+Does `patch` define a `TypedDict` in test code to describe the shape of a production config, payload, response, or domain data structure (rather than only typing a test-local fixture/helper's own arguments)? If production code produces or consumes that shape, the type belongs in production code and should be imported by the test.'''
+comment = '''
+Please define this `TypedDict` (or model) in the production code and import it here, so the test shares the real type instead of duplicating the shape locally.'''

@@ -3,6 +3,7 @@ severity = 'nit'
 threshold = 0.90
 paths = ['api/**/*.py']
 gate = true
+hint_scope = 'hunk'
 hint = '\.__new__\('
 also_guarded_by = ['no-new-constructor-bypass']
 examples = [
@@ -12,6 +13,6 @@ examples = [
 
 [noul]
 question = '''
-Does `patch` create an object by calling `__new__` directly to skip `__init__`?'''
+Does `patch` create an object by calling `__new__` directly (such as `Cls.__new__(Cls)` or `object.__new__(Cls)`) to skip `__init__`, including replacing one `__new__` call with another?'''
 comment = '''
 Please construct it through `__init__` rather than bypassing it with `__new__`.'''

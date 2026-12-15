@@ -3,7 +3,7 @@ severity = 'nit'
 threshold = 0.30
 paths = ['api/**/*.py']
 gate = true
-hint = '->\s*(?:object|Any)\b|:\s*(?:object|Any)\b|\bdef\s[^#]*\*\*?\w+|^\s*\*\*?\w+\s*[:,)]'
+hint = '->\s*(?:object|Any)\b|:\s*(?:object|Any)\b|\bdef\s+\w+(?:\[[^\]]*\])?\s*\([^#)]*\*\*?\w+(?:\s*:\s*(?:object|Any)\b|\s*[,)=])|^\s*\*\*?\w+\s*(?::\s*(?:object|Any)\b|[,)])|\bCallable\[\s*\.\.\.\s*,'
 examples = [
   'https://github.com/langgenius/dify/pull/45766#discussion_r4505010078',
   'https://github.com/langgenius/dify/pull/45767#discussion_r4505008980',
@@ -17,19 +17,19 @@ examples = [
 
 [choice]
 question = '''
-How should the `object` / `Any` annotation, or the catch-all `*args` / `**kwargs`, in `patch` be fixed?'''
+How should the `object` / `Any` annotation, `Callable[..., ...]`, or catch-all `*args` / `**kwargs` in `patch` be fixed?'''
 
 [choice.options.paramspec]
 criteria = '''
-`*args` / `**kwargs` are forwarded to, or stand in for, another callable: a wrapper, a decorator, a mock side_effect, a fake of a real function.'''
+Untyped or `object`/`Any`-typed `*args` / `**kwargs`, or `Callable[..., ...]`, wraps or forwards directly to another callable (a decorator, wrapper, or mock side_effect that calls through to the wrapped function) AND does not already declare a ParamSpec (`[**P]`, `P.args`, `P.kwargs`). Do not pick this for callbacks, event listeners, recorders, or `@override` methods that do not forward to a wrapped callable.'''
 comment = '''
 This forwards to another callable, so use a ParamSpec: `def f[**P](*args: P.args, **kwargs: P.kwargs)`, and the signature follows the callable it wraps.'''
 
 [choice.options.explicit-params]
 criteria = '''
-`*args` / `**kwargs` (typed `object`, `Any` or untyped) are used for a fixed set of known arguments, for example a helper or factory that reads specific keys from kwargs, instead of declaring those parameters.'''
+`*args` / `**kwargs` (typed `object`, `Any` or untyped) are used for a fixed set of known arguments — such as a test helper/factory reading keys from kwargs, an event listener, a recorder `__call__`, or a stub callback that does not forward to a wrapped callable — instead of declaring those parameters explicitly.'''
 comment = '''
-This doesn't need `**kwargs`: write the parameters out with their types. It's just a test helper, so listing every parameter is fine.'''
+This doesn't need `*args` / `**kwargs`: write the parameters out with their types explicitly.'''
 
 [choice.options.concrete-type]
 criteria = '''
@@ -39,4 +39,4 @@ Please use the precise type here, not `object` / `Any`: e.g. `-> str`, `-> Sessi
 
 [choice.options.fine]
 criteria = '''
-`patch` adds no `object` / `Any` annotation and no catch-all `*args` / `**kwargs`. Only a value that is passed straight through to a sink like logging without being inspected may stay `object`; parametrized test parameters and `__exit__` parameters do not count as fine.'''
+`patch` adds no loose `object` / `Any` annotation, no `Callable[..., ...]`, and no untyped or `object`/`Any`-typed `*args` / `**kwargs` (code already using `ParamSpec` or concrete variadic types is fine). Only a value passed straight through to a sink like logging without being inspected may stay `object`; parametrized test parameters and `__exit__` parameters do not count as fine.'''

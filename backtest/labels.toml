@@ -603,3 +603,247 @@ rule = 'use-inspect-unwrap'
 [[label]]
 comment = 'https://github.com/langgenius/dify/pull/46419#discussion_r4577715803'
 rule = 'use-inspect-unwrap'
+
+# --- dataset 2026-11-30: asukaminato0721's threads collected 2026-11-25..30,
+# labelled by reading each (see dataset/2026-11-30.md).
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46342#discussion_r4571296294'
+rule = 'tests-real-dependencies'
+option = 'use-sqlite-session'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46387#discussion_r4578114520'
+rule = 'precise-types'
+option = 'explicit-params'
+
+# --- dataset 2026-12-07: asukaminato0721's threads collected 2026-11-28..12-07,
+# labelled by reading each (see dataset/2026-12-07.md). Unattended run: the
+# borderline ones (46351 r4578022521, 46184 r4582418589) are marked there.
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46401#discussion_r4577996975'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46401#discussion_r4577997166'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46401#discussion_r4577997461'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46401#discussion_r4577997979'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46401#discussion_r4577998335'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46351#discussion_r4578022521'
+rule = 'tests-real-dependencies'
+option = 'inject-dependency'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46184#discussion_r4582418589'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46335#discussion_r4582423964'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46415#discussion_r4736834424'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/47448#discussion_r4736795162'
+rule = 'tests-real-dependencies'
+option = 'use-sqlite-session'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46366#discussion_r4578017870'
+rule = 'types-in-origin-code'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46415#discussion_r4578109921'
+rule = 'parse-dont-validate'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46457#discussion_r4579401763'
+rule = 'parse-dont-validate'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46457#discussion_r4582173629'
+rule = 'parse-dont-validate'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46366#discussion_r4680393075'
+rule = 'parse-dont-validate'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/47429#discussion_r4734491337'
+rule = 'no-reflection'
+
+
+# Dataset 2026-12-15 (window 2026-12-07 -> 2026-12-15)
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46438#discussion_r4577713093'
+rule = 'parse-dont-validate'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46360#discussion_r4577981363'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46360#discussion_r4577982040'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46357#discussion_r4577984510'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46357#discussion_r4577984750'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46357#discussion_r4577985407'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46416#discussion_r4578009645'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46416#discussion_r4578010271'
+rule = 'tests-real-dependencies'
+option = 'use-sqlite-session'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46416#discussion_r4578010494'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46416#discussion_r4578010646'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46416#discussion_r4578010851'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4578115834'
+rule = 'precise-types'
+option = 'explicit-params'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46365#discussion_r4578117979'
+rule = 'precise-types'
+option = 'paramspec'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46453#discussion_r4578585426'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46453#discussion_r4578585892'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46453#discussion_r4578586366'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46451#discussion_r4578736836'
+rule = 'types-in-origin-code'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46458#discussion_r4579403350'
+rule = 'types-in-origin-code'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46459#discussion_r4579404545'
+rule = 'types-in-origin-code'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46460#discussion_r4579540447'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46460#discussion_r4579540719'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46460#discussion_r4579540990'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46460#discussion_r4579541249'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46460#discussion_r4579541888'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46442#discussion_r4579721247'
+rule = 'tests-real-dependencies'
+option = 'import-real-class'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4587367557'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4587372266'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4587373854'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4587374755'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4587376338'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46368#discussion_r4668983272'
+rule = 'no-bypass-init'
+
+[[label]]
+comment = 'https://github.com/langgenius/dify/pull/46333#discussion_r4866925789'
+rule = 'tests-real-dependencies'
+option = 'use-sqlite-session'

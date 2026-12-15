@@ -128,26 +128,59 @@ reason = "reply disagrees (0.92)"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321830"
 rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321844"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321857"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321869"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4759029710"
+rule = "precise-types"
+option = "concrete-type"
 outcome = "pending"
 reason = "pull request still open"
 
 [[feedback]]
-comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321844"
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4759029728"
+rule = "parse-dont-validate"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4759029747"
 rule = "tests-real-dependencies"
 option = "protocol-di"
 outcome = "pending"
 reason = "pull request still open"
 
 [[feedback]]
-comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321857"
-rule = "tests-real-dependencies"
-option = "import-real-class"
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4759029760"
+rule = "parse-dont-validate"
 outcome = "pending"
 reason = "pull request still open"
 
 [[feedback]]
-comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4585321869"
-rule = "parse-dont-validate"
+comment = "https://github.com/langgenius/dify/pull/44170#discussion_r4759029774"
+rule = "precise-types"
+option = "concrete-type"
 outcome = "pending"
 reason = "pull request still open"
 
@@ -275,34 +308,40 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4584184866"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4584184882"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4584184894"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4584184899"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4584184910"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/44842#discussion_r4799542506"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44843#discussion_r4584183889"
@@ -321,8 +360,8 @@ reason = "pull request finished, comment untouched"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/44896#discussion_r4584182921"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "lines changed afterwards"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45000#discussion_r4585585608"
@@ -479,7 +518,7 @@ comment = "https://github.com/langgenius/dify/pull/45631#discussion_r4610612392"
 rule = "precise-types"
 option = "paramspec"
 outcome = "wrong"
-reason = "reply disagrees (0.91)"
+reason = "reply disagrees (0.92)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45775#discussion_r4585318389"
@@ -524,7 +563,7 @@ comment = "https://github.com/langgenius/dify/pull/45821#discussion_r4586055716"
 rule = "precise-types"
 option = "paramspec"
 outcome = "wrong"
-reason = "reply disagrees (0.92)"
+reason = "reply disagrees (0.93)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45838#discussion_r4585316760"
@@ -567,8 +606,8 @@ reason = "pull request still open"
 comment = "https://github.com/langgenius/dify/pull/45889#discussion_r4585315585"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4585314838"
@@ -625,7 +664,7 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4596594515"
 rule = "no-test-for-type-errors"
 outcome = "wrong"
-reason = "reply disagrees (0.75)"
+reason = "reply disagrees (0.77)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4596594522"
@@ -715,6 +754,61 @@ outcome = "right"
 reason = "resolved"
 
 [[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4724400923"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4724400929"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4727393623"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4727393629"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4729580844"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4729580846"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4729580850"
+rule = "precise-types"
+option = "paramspec"
+outcome = "wrong"
+reason = "reply disagrees (0.89)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4729700855"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/45896#discussion_r4729700857"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45968#discussion_r4585579275"
 rule = "no-type-ignore"
 outcome = "right"
@@ -738,7 +832,7 @@ comment = "https://github.com/langgenius/dify/pull/45968#discussion_r4585579332"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
 outcome = "wrong"
-reason = "reply disagrees (0.75)"
+reason = "reply disagrees (0.77)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/45968#discussion_r4585885225"
@@ -811,7 +905,7 @@ reason = "pull request still open"
 comment = "https://github.com/langgenius/dify/pull/46172#discussion_r4584180963"
 rule = "tests-behavior-not-calls"
 outcome = "right"
-reason = "lines changed afterwards"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46184#discussion_r4584179849"
@@ -842,6 +936,19 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46184#discussion_r4609125936"
 rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46184#discussion_r4735247391"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46184#discussion_r4735247401"
+rule = "tests-behavior-not-calls"
 outcome = "right"
 reason = "resolved"
 
@@ -880,15 +987,15 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4587228284"
 rule = "inject-session"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4587228301"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4587228315"
@@ -900,8 +1007,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4587228326"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4587228335"
@@ -927,26 +1034,45 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4596591245"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4708247109"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46187#discussion_r4735246393"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46333#discussion_r4729921922"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46333#discussion_r4729921925"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46334#discussion_r4584176230"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46334#discussion_r4584176250"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46335#discussion_r4584742794"
@@ -965,14 +1091,14 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46335#discussion_r4584742823"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46335#discussion_r4585030730"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "wrong"
+reason = "reply disagrees (0.76)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4584174022"
@@ -1020,8 +1146,8 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4585312079"
 rule = "precise-types"
 option = "paramspec"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4585312091"
@@ -1039,8 +1165,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4597379281"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4609041814"
@@ -1070,6 +1196,13 @@ outcome = "right"
 reason = "resolved"
 
 [[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46341#discussion_r4746902955"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "wrong"
+reason = "reply disagrees (0.88)"
+
+[[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46342#discussion_r4584172696"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
@@ -1080,15 +1213,15 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46342#discussion_r4692568900"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46351#discussion_r4584171389"
 rule = "precise-types"
 option = "paramspec"
 outcome = "wrong"
-reason = "reply disagrees (0.88)"
+reason = "reply disagrees (0.85)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46351#discussion_r4584171414"
@@ -1118,7 +1251,7 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46351#discussion_r4715939583"
 rule = "parse-dont-validate"
 outcome = "wrong"
-reason = "reply disagrees (0.86)"
+reason = "reply disagrees (0.87)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4583863272"
@@ -1178,20 +1311,20 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4596364230"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4609040290"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4609040301"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4609305260"
@@ -1224,8 +1357,20 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4652599526"
 rule = "tests-real-dependencies"
 option = "protocol-di"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4913755689"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46353#discussion_r4913953727"
+rule = "parse-dont-validate"
+outcome = "wrong"
+reason = "reply disagrees (0.70)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46356#discussion_r4584168863"
@@ -1275,8 +1420,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46356#discussion_r4640638891"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46357#discussion_r4584167557"
@@ -1299,8 +1444,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46357#discussion_r4585309893"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46357#discussion_r4587578326"
@@ -1406,8 +1551,15 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46365#discussion_r4610751866"
 rule = "precise-types"
 option = "paramspec"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46365#discussion_r4866464437"
+rule = "precise-types"
+option = "paramspec"
+outcome = "wrong"
+reason = "reply disagrees (0.97)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46366#discussion_r4584161692"
@@ -1435,6 +1587,13 @@ outcome = "right"
 reason = "resolved"
 
 [[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46366#discussion_r4725558192"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46368#discussion_r4584160292"
 rule = "precise-types"
 option = "concrete-type"
@@ -1458,8 +1617,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46368#discussion_r4651245459"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46387#discussion_r4584158757"
@@ -1594,20 +1753,26 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46393#discussion_r4596704487"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46393#discussion_r4657096950"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46393#discussion_r4707420699"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46393#discussion_r4852391557"
+rule = "parse-dont-validate"
+outcome = "wrong"
+reason = "reply disagrees (0.83)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46394#discussion_r4584153553"
@@ -1654,7 +1819,13 @@ comment = "https://github.com/langgenius/dify/pull/46399#discussion_r4595835666"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
 outcome = "wrong"
-reason = "reply disagrees (0.78)"
+reason = "reply disagrees (0.80)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46399#discussion_r4733932637"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46401#discussion_r4584152277"
@@ -1682,6 +1853,12 @@ rule = "tests-real-dependencies"
 option = "import-real-class"
 outcome = "right"
 reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46401#discussion_r4737208569"
+rule = "tests-behavior-not-calls"
+outcome = "wrong"
+reason = "reply disagrees (0.75)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46407#discussion_r4584150582"
@@ -1749,10 +1926,36 @@ outcome = "right"
 reason = "resolved"
 
 [[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46416#discussion_r4730976268"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46416#discussion_r4730976274"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46416#discussion_r4733931343"
+rule = "precise-types"
+option = "paramspec"
+outcome = "wrong"
+reason = "reply disagrees (0.95)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46416#discussion_r4851134909"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46418#discussion_r4584132383"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46418#discussion_r4584132399"
@@ -1763,20 +1966,20 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46418#discussion_r4584145302"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46418#discussion_r4584145329"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46418#discussion_r4714478097"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46419#discussion_r4584143832"
@@ -1794,40 +1997,86 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131248"
 rule = "no-reflection"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131266"
 rule = "no-reflection"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131282"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131295"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131307"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4584131317"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4739369812"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4746884671"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4746884682"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4748891523"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4749179828"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4750061164"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46420#discussion_r4751094294"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46427#discussion_r4585303424"
@@ -1871,8 +2120,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46438#discussion_r4587034761"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46438#discussion_r4588121960"
@@ -1890,14 +2139,14 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46438#discussion_r4595831508"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46438#discussion_r4673568255"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46442#discussion_r4584139328"
@@ -1949,7 +2198,7 @@ comment = "https://github.com/langgenius/dify/pull/46442#discussion_r4692550815"
 rule = "precise-types"
 option = "concrete-type"
 outcome = "wrong"
-reason = "reply disagrees (0.85)"
+reason = "reply disagrees (0.82)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46446#discussion_r4585301289"
@@ -1998,8 +2247,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46451#discussion_r4677653041"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46453#discussion_r4584135239"
@@ -2089,20 +2338,26 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46453#discussion_r4657715079"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46453#discussion_r4657715086"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46453#discussion_r4657715093"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46453#discussion_r4820820974"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46457#discussion_r4583995474"
@@ -2243,7 +2498,7 @@ comment = "https://github.com/langgenius/dify/pull/46457#discussion_r4692546508"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
 outcome = "wrong"
-reason = "reply disagrees (0.70)"
+reason = "reply disagrees (0.71)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46458#discussion_r4583993443"
@@ -2301,8 +2556,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46458#discussion_r4595826166"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4583991971"
@@ -2347,8 +2602,8 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4692541386"
 rule = "tests-real-dependencies"
 option = "import-real-class"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4692541399"
@@ -2371,6 +2626,24 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4694734822"
 rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4734927358"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4736742439"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46459#discussion_r4736742446"
+rule = "tests-behavior-not-calls"
 outcome = "right"
 reason = "resolved"
 
@@ -2416,8 +2689,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4586513058"
 rule = "tests-behavior-not-calls"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4586513080"
@@ -2456,8 +2729,8 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4586853407"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4587202920"
@@ -2476,29 +2749,88 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4595824982"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4595824993"
 rule = "tests-real-dependencies"
 option = "import-real-class"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4657146585"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4707407922"
 rule = "tests-real-dependencies"
 option = "import-real-class"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "wrong"
+reason = "reply disagrees (0.70)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4736740218"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4736740238"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4736740248"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4736740256"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4737031404"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4737031417"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4746874461"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4746874479"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46460#discussion_r4776346519"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4583990443"
@@ -2536,8 +2868,8 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4584125228"
 rule = "precise-types"
 option = "concrete-type"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4584125245"
@@ -2554,20 +2886,20 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4586849407"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "wrong"
+reason = "reply disagrees (0.70)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4586849421"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4587380082"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46461#discussion_r4587380103"
@@ -2597,21 +2929,21 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4583989194"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4583989211"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4583989222"
 rule = "tests-real-dependencies"
 option = "inject-dependency"
-outcome = "wrong"
-reason = "reply disagrees (0.71)"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4584123027"
@@ -2629,8 +2961,8 @@ reason = "resolved"
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4584123042"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4586510244"
@@ -2642,7 +2974,7 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4595823113"
 rule = "parse-dont-validate"
 outcome = "wrong"
-reason = "reply disagrees (0.74)"
+reason = "reply disagrees (0.73)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4595823128"
@@ -2660,19 +2992,26 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4609029706"
 rule = "parse-dont-validate"
 outcome = "wrong"
-reason = "reply disagrees (0.88)"
+reason = "reply disagrees (0.87)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4609485912"
 rule = "no-test-for-type-errors"
 outcome = "wrong"
-reason = "reply disagrees (0.85)"
+reason = "reply disagrees (0.81)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4609485929"
 rule = "parse-dont-validate"
-outcome = "pending"
-reason = "pull request still open"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/46463#discussion_r4797208891"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46464#discussion_r4585297913"
@@ -2731,7 +3070,7 @@ comment = "https://github.com/langgenius/dify/pull/46644#discussion_r4611043750"
 rule = "precise-types"
 option = "concrete-type"
 outcome = "wrong"
-reason = "reply disagrees (0.75)"
+reason = "reply disagrees (0.70)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46645#discussion_r4609881060"
@@ -2799,7 +3138,7 @@ reason = "resolved"
 comment = "https://github.com/langgenius/dify/pull/46648#discussion_r4611517451"
 rule = "no-type-ignore"
 outcome = "wrong"
-reason = "reply disagrees (0.83)"
+reason = "reply disagrees (0.84)"
 
 [[feedback]]
 comment = "https://github.com/langgenius/dify/pull/46709#discussion_r4624923594"
@@ -2873,3 +3212,941 @@ rule = "precise-types"
 option = "concrete-type"
 outcome = "right"
 reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47113#discussion_r4850547756"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47204#discussion_r4737352565"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47365#discussion_r4721711846"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47375#discussion_r4720134918"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47375#discussion_r4720134930"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47375#discussion_r4720134946"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47375#discussion_r4747984946"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47392#discussion_r4720133340"
+rule = "no-type-ignore"
+outcome = "ignored"
+reason = "pull request finished, comment untouched"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47392#discussion_r4720133350"
+rule = "inject-session"
+outcome = "ignored"
+reason = "pull request finished, comment untouched"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47392#discussion_r4720133359"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "ignored"
+reason = "pull request finished, comment untouched"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47402#discussion_r4725548807"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47402#discussion_r4727482674"
+rule = "tests-behavior-not-calls"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47406#discussion_r4725261073"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4728216293"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4729842943"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4729842949"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730302739"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730302743"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730302747"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730302750"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730925906"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4730925912"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47418#discussion_r4731289623"
+rule = "parse-dont-validate"
+outcome = "wrong"
+reason = "reply disagrees (0.74)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4730694360"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4730694367"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4730694373"
+rule = "parse-dont-validate"
+outcome = "ignored"
+reason = "pull request finished, comment untouched"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4733924926"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4733924934"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4733924943"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4733924950"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4738542027"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4740581978"
+rule = "inject-session"
+outcome = "wrong"
+reason = "reply disagrees (0.76)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47419#discussion_r4740581997"
+rule = "parse-dont-validate"
+outcome = "wrong"
+reason = "reply disagrees (0.79)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47429#discussion_r4733988846"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47429#discussion_r4734113605"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47429#discussion_r4734113609"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47430#discussion_r4733988013"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47431#discussion_r4733987191"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47431#discussion_r4734111687"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47431#discussion_r4734111691"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47431#discussion_r4734301416"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734501206"
+rule = "tests-real-dependencies"
+option = "use-sqlite-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734501216"
+rule = "precise-types"
+option = "paramspec"
+outcome = "wrong"
+reason = "reply disagrees (0.92)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734501222"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734501229"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734640639"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4734993170"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47448#discussion_r4735225444"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47498#discussion_r4870892048"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47625#discussion_r4779071265"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47625#discussion_r4782573798"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47625#discussion_r4782963882"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47666#discussion_r4779070136"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47666#discussion_r4779070150"
+rule = "use-inspect-unwrap"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47666#discussion_r4779070156"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47802#discussion_r4870889825"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47844#discussion_r4870886478"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47852#discussion_r4814783038"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47852#discussion_r4814783042"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47852#discussion_r4814783043"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47852#discussion_r4815446325"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47852#discussion_r4815446330"
+rule = "precise-types"
+option = "paramspec"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47880#discussion_r4816378063"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47880#discussion_r4820815789"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47880#discussion_r4833013115"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47880#discussion_r4835860893"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "wrong"
+reason = "reply disagrees (0.90)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47880#discussion_r4870884473"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47893#discussion_r4870882285"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47893#discussion_r4870882307"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/47893#discussion_r4870882322"
+rule = "precise-types"
+option = "paramspec"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48038#discussion_r4849975405"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48065#discussion_r4849973203"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48065#discussion_r4849973213"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48065#discussion_r4849973219"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48065#discussion_r4887367715"
+rule = "parse-dont-validate"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48065#discussion_r4887367731"
+rule = "parse-dont-validate"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48068#discussion_r4849971586"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48087#discussion_r4851629213"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48087#discussion_r4851629228"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48148#discussion_r4865652561"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48148#discussion_r4866013811"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48148#discussion_r4866013823"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48148#discussion_r4866243764"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48148#discussion_r4866456786"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "wrong"
+reason = "reply disagrees (0.83)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48158#discussion_r4869494389"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48158#discussion_r4869494407"
+rule = "tests-behavior-not-calls"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4866242570"
+rule = "avoid-cast"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4866242581"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4866351670"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4866870142"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4866870155"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4873903322"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48162#discussion_r4883339537"
+rule = "parse-dont-validate"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48231#discussion_r4869492405"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48231#discussion_r4869492427"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48246#discussion_r4869490802"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48246#discussion_r4869490826"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48271#discussion_r4871060366"
+rule = "tests-behavior-not-calls"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48271#discussion_r4871242016"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48271#discussion_r4871242038"
+rule = "parse-dont-validate"
+outcome = "wrong"
+reason = "reply disagrees (0.80)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48271#discussion_r4871412293"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48271#discussion_r4871584165"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48298#discussion_r4883586697"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48298#discussion_r4883586713"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48328#discussion_r4883585353"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48333#discussion_r4883583910"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48333#discussion_r4883583928"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48333#discussion_r4890453851"
+rule = "precise-types"
+option = "paramspec"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48333#discussion_r4890453875"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48333#discussion_r4902251862"
+rule = "precise-types"
+option = "paramspec"
+outcome = "wrong"
+reason = "reply disagrees (0.84)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48377#discussion_r4891771646"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48389#discussion_r4892096315"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48389#discussion_r4892096334"
+rule = "precise-types"
+option = "explicit-params"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48389#discussion_r4892479528"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "wrong"
+reason = "reply disagrees (0.72)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48389#discussion_r4892479550"
+rule = "parse-dont-validate"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4895778163"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4895778171"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4896900626"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4896900634"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4896900641"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48391#discussion_r4897975672"
+rule = "tests-real-dependencies"
+option = "protocol-di"
+outcome = "wrong"
+reason = "reply disagrees (0.81)"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48437#discussion_r4901626082"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48437#discussion_r4901626090"
+rule = "precise-types"
+option = "paramspec"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48437#discussion_r4901626096"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48438#discussion_r4901625265"
+rule = "inject-session"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48438#discussion_r4901625272"
+rule = "precise-types"
+option = "paramspec"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48438#discussion_r4901625281"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48448#discussion_r4902397344"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48450#discussion_r4905174796"
+rule = "precise-types"
+option = "paramspec"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908349192"
+rule = "precise-types"
+option = "concrete-type"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908349197"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908349211"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908349224"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908437350"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48452#discussion_r4908531002"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48463#discussion_r4905173850"
+rule = "avoid-cast"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48463#discussion_r4905173864"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48463#discussion_r4905173872"
+rule = "avoid-cast"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48463#discussion_r4906921759"
+rule = "avoid-cast"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48464#discussion_r4905173299"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "pending"
+reason = "pull request still open"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48505#discussion_r4908626071"
+rule = "parse-dont-validate"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48505#discussion_r4908626085"
+rule = "precise-types"
+option = "paramspec"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48519#discussion_r4911377288"
+rule = "tests-real-dependencies"
+option = "import-real-class"
+outcome = "right"
+reason = "resolved"
+
+[[feedback]]
+comment = "https://github.com/langgenius/dify/pull/48554#discussion_r4922913316"
+rule = "tests-real-dependencies"
+option = "inject-dependency"
+outcome = "pending"
+reason = "pull request still open"
